@@ -2,13 +2,13 @@
 
 > Deep Learning project for automatic image captioning using CNN (Xception) + LSTM architecture.
 
-## 📋 Overview
+## Overview
 
 This project implements an image captioning system that generates descriptive captions for images using:
 - **Encoder**: Pre-trained Xception CNN for feature extraction (2048-dim vectors)
 - **Decoder**: LSTM with attention for sequence generation
 
-## 🏗 Architecture
+## Architecture
 
 ```
 ┌─────────────┐      ┌─────────────┐
@@ -18,7 +18,7 @@ This project implements an image captioning system that generates descriptive ca
 └─────────────┘      └─────────────┘
 ```
 
-## 📊 Results
+## Results
 
 | Metric | Score |
 |--------|-------|
@@ -30,7 +30,7 @@ This project implements an image captioning system that generates descriptive ca
 - **Max Caption Length**: 35 tokens
 - **Training Epochs**: 50
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 captioning/
@@ -49,7 +49,7 @@ captioning/
 └── README.md                    # This file
 ```
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Install Dependencies
 ```bash
@@ -71,7 +71,7 @@ python src/train.py --epochs 50 --batch_size 32
 python src/inference.py --image_path path/to/image.jpg
 ```
 
-## 🔧 Requirements
+## Requirements
 
 ```
 tensorflow>=2.10.0
@@ -82,11 +82,11 @@ tqdm>=4.64.0
 matplotlib>=3.5.0
 ```
 
-## 📝 Dataset
+## Dataset
 
 - **Flickr8k**: 8,000 images with 5 captions each
 - Train: 6,000 | Dev: 1,000 | Test: 1,000
 
-## 📄 License
+## License
 
 MIT License

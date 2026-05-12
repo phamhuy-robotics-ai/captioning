@@ -1,0 +1,16 @@
+# Dataset
+*.zip
+
+# Model files
+*.keras
+*.h5
+*.pth
+
+# Pickle files
+*.p
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store

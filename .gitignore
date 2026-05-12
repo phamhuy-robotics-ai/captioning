@@ -1,0 +1,33 @@
+# Data files (large)
+*.zip
+*.p
+*.h5
+*.pth
+
+# Models (large)
+models/*.keras
+models/*.h5
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+venv/
+env/
+
+# Logs
+*.log

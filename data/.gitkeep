@@ -1,0 +1,5 @@
+# Place your dataset files here:
+# - Flickr8k_Dataset/ (images)
+# - Flickr8k_text/ (captions and splits)
+# - features.p (extracted features)
+# - descriptions.txt (cleaned captions)

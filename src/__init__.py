@@ -1,0 +1,1 @@
+"""Image Captioning Project - CNN-LSTM Architecture"""
